@@ -12,8 +12,8 @@
 - 🔭 I’m currently working on **Next.js, GSAP, and MERN projects**
 - 🌱 I’m learning more about **modern frontend animation & full-stack scalability**
 - 💬 Ask me about **Next.js, React, MongoDB, Express.js, GSAP animations**
-- 📫 Reach me at: **urviandani.email@example.com**
-- ⚡ Fun fact: *I animate pixels and caffeinate bugs!* ☕🐛
+- 📫 Email: **urviandani.email@example.com**
+  
 
 ---
 
