@@ -19,8 +19,9 @@
 
 ## 🛠 Tech Stack
 
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,npm,nestjs,mongodb,postgres,js,ts,html,css,tailwind,bootstrap,git,github,figma,postman,vscode,vercel,netlify,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,bootstrap,mongodb" />
 </p>
 
 ---
@@ -28,11 +29,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=urviandani&show_icons=true&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=urviandani&theme=github-dark&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=andaniurvi18%2Dglitch&show_icons=true&theme=github_dark" />
 </p>
 
 ---
