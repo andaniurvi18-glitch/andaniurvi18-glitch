@@ -9,20 +9,21 @@
 
 ### 💡 About Me
 
-- 🔭 I’m currently working on **Next.js, GSAP, and MERN projects**
-- 🌱 I’m learning more about **modern frontend animation & full-stack scalability**
-- 💬 Ask me about **Next.js, React, MongoDB, Express.js, GSAP animations**
-- 📫 Email: **urviandani.email@example.com**
+
+- 🌱 Learning **React, Next.js, and backend basics**
+- 💼 Currently doing an **Internship in Web Development**
+- 📚 Improving skills through practical work
+- 📫 Email: **andaniurvi18@gmail.com**
   
 
 ---
 
 ## 🛠 Tech Stack
 
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,bootstrap,mongodb" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,bootstrap,mongodb,github,figma" />
 </p>
+
 
 ---
 
